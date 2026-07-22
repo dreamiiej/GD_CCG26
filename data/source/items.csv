@@ -1,0 +1,6 @@
+id,name,description,type,icon,sell_price,stack_max,buy_price
+#string,string,string,string,string,int,int,int
+item_turnip_seed,防风草种子,种植后6天收获,crop_seed,res://assets/art/items/turnip_seed.png,0,99,20
+item_turnip,防风草,新鲜蔬菜,crop,res://assets/art/items/turnip.png,35,99,0
+item_hoe,锄头,用于耕地,tool,res://assets/art/items/hoe.png,0,1,0
+item_watering_can,浇水壶,用于浇水,tool,res://assets/art/items/watering_can.png,0,1,0

@@ -1,0 +1,42 @@
+{
+  "item_turnip_seed": {
+    "id": "item_turnip_seed",
+    "name": "防风草种子",
+    "description": "种植后6天收获",
+    "type": "crop_seed",
+    "icon": "res://assets/art/items/turnip_seed.png",
+    "sell_price": 0,
+    "stack_max": 99,
+    "buy_price": 20
+  },
+  "item_turnip": {
+    "id": "item_turnip",
+    "name": "防风草",
+    "description": "新鲜蔬菜",
+    "type": "crop",
+    "icon": "res://assets/art/items/turnip.png",
+    "sell_price": 35,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_hoe": {
+    "id": "item_hoe",
+    "name": "锄头",
+    "description": "用于耕地",
+    "type": "tool",
+    "icon": "res://assets/art/items/hoe.png",
+    "sell_price": 0,
+    "stack_max": 1,
+    "buy_price": 0
+  },
+  "item_watering_can": {
+    "id": "item_watering_can",
+    "name": "浇水壶",
+    "description": "用于浇水",
+    "type": "tool",
+    "icon": "res://assets/art/items/watering_can.png",
+    "sell_price": 0,
+    "stack_max": 1,
+    "buy_price": 0
+  }
+}

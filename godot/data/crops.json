@@ -1,0 +1,14 @@
+{
+  "crop_turnip": {
+    "id": "crop_turnip",
+    "seed_item_id": "item_turnip_seed",
+    "harvest_item_id": "item_turnip",
+    "grow_days": 6,
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "sprite_stages": "['res://assets/art/crops/turnip']"
+  }
+}

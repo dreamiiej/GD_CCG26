@@ -1,0 +1,3 @@
+shop_id,item_id,price,stock
+#string,ref:items,int,int
+shop_general,item_turnip_seed,20,-1

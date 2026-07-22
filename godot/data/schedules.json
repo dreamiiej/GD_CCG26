@@ -1,0 +1,26 @@
+{
+  "npc_mayor|春|1|08:00": {
+    "npc_id": "npc_mayor",
+    "season": "春",
+    "weekday": 1,
+    "time_start": "08:00",
+    "time_end": "12:00",
+    "map_id": "town",
+    "position": [
+      10,
+      8
+    ]
+  },
+  "npc_mayor|春|1|14:00": {
+    "npc_id": "npc_mayor",
+    "season": "春",
+    "weekday": 1,
+    "time_start": "14:00",
+    "time_end": "18:00",
+    "map_id": "town",
+    "position": [
+      15,
+      12
+    ]
+  }
+}

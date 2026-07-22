@@ -1,0 +1,8 @@
+{
+  "shop_general|item_turnip_seed": {
+    "shop_id": "shop_general",
+    "item_id": "item_turnip_seed",
+    "price": 20,
+    "stock": -1
+  }
+}

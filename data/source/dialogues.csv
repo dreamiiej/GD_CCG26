@@ -1,0 +1,4 @@
+id,npc_id,text,next_id,choices
+#string,ref:npcs,string,string,string[]
+dlg_mayor_welcome,npc_mayor,欢迎来到农场小镇！,, 
+dlg_mayor_shop,npc_mayor,种子在杂货店有售。,,
