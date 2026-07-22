@@ -35,6 +35,12 @@ func get_item(item_id: String) -> Dictionary:
 func get_crop(crop_id: String) -> Dictionary:
 	return get_row("crops", crop_id)
 
+func get_crop_by_seed(seed_item_id: String) -> Dictionary:
+	for row in get_table("crops").values():
+		if row.get("seed_item_id", "") == seed_item_id:
+			return row
+	return {}
+
 func get_npc(npc_id: String) -> Dictionary:
 	return get_row("npcs", npc_id)
 

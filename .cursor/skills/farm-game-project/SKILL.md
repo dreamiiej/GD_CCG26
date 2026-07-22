@@ -3,7 +3,7 @@ name: farm-game-project
 description: Godot 4 星露谷类 2D 农场游戏（GD_CCG26）项目架构、已实现功能、策划表转表流程与开发约定。在开发新功能、修改策划表、添加场景/Autoload、或需要了解项目全貌时自动使用。用户说「更新项目 skill」「sync skill」「刷新 skill」时执行 skill 更新流程。
 metadata:
   last_updated: "2026-07-22"
-  godot_version: "4.3"
+  godot_version: "4.7"
   project_version: "0.2.0"
 ---
 
@@ -13,7 +13,7 @@ metadata:
 
 | 项 | 值 |
 |----|-----|
-| 引擎 | Godot 4.3，2D 俯视角像素风 |
+| 引擎 | Godot 4.7，2D 俯视角像素风 |
 | 工程根目录 | `godot/`（用 Godot 打开此目录） |
 | 入口场景 | `godot/game/scenes/main/main.tscn` |
 | 设计总览 | `docs/开发方案.md` |

@@ -16,7 +16,12 @@ var player_max_hp: int = PLAYER_MAX_HP
 var equipped_weapon: String = DEFAULT_WEAPON
 var equipped_rod: String = DEFAULT_ROD
 var dungeon_loot: Dictionary = {}
-var inventory: Dictionary = {"item_rod_bamboo": 1}
+var inventory: Dictionary = {
+	"item_hoe": 1,
+	"item_watering_can": 1,
+	"item_turnip_seed": 15,
+	"item_rod_bamboo": 1,
+}
 var fishing_level: int = 0
 var fishing_exp: int = 0
 
