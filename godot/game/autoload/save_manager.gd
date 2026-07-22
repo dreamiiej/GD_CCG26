@@ -18,6 +18,7 @@ func save_game(slot: int = 0) -> bool:
 			"inventory": InventoryManager.get_save_data(),
 			"quests": QuestManager.get_save_data(),
 		},
+		"farm_tiles": FarmManager.get_save_data(),
 	}
 	var path := "%sslot_%d.json" % [SAVE_DIR, slot]
 	var file := FileAccess.open(path, FileAccess.WRITE)
@@ -45,5 +46,6 @@ func load_game(slot: int = 0) -> bool:
 	InventoryManager.load_data(player_data.get("inventory", {}))
 	var quest_data: Dictionary = player_data.get("quests", {})
 	QuestManager.load_data(quest_data.get("active", {}), quest_data.get("completed", []))
+	FarmManager.load_data(data.get("farm_tiles", []))
 	EventBus.money_changed.emit(GameState.money)
 	return true

@@ -4,7 +4,7 @@
 
 - **last_updated**: 2026-07-22
 - **project_version**: 0.2.0
-- **godot_version**: 4.3
+- **godot_version**: 4.7
 
 ## Autoload 单例
 
