@@ -8,3 +8,17 @@ signal crop_harvested(crop_id: String, item_id: String)
 signal money_changed(amount: int)
 signal dialogue_started(npc_id: String)
 signal dialogue_ended(npc_id: String)
+signal player_hp_changed(current: int, maximum: int)
+signal player_died
+signal enemy_killed(enemy_id: String)
+signal floor_cleared(floor: int)
+signal floor_changed(floor: int)
+signal loot_picked(item_id: String, count: int)
+signal attack_performed
+signal fishing_cast(spot_id: String)
+signal fishing_bite(fish_id: String)
+signal fishing_minigame_start(fish_id: String)
+signal fishing_success(fish_id: String, item_id: String)
+signal fishing_failed
+signal fishing_state_changed(state: int)
+signal fishing_level_up(level: int)

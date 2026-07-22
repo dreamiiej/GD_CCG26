@@ -1,0 +1,62 @@
+{
+  "1": {
+    "floor": 1,
+    "name": "矿井入口",
+    "enemy_pool": [
+      "enemy_green_slime",
+      "enemy_bat"
+    ],
+    "spawn_min": 3,
+    "spawn_max": 4,
+    "obstacle_count": 6,
+    "next_floor": 2
+  },
+  "2": {
+    "floor": 2,
+    "name": "浅层矿道",
+    "enemy_pool": [
+      "enemy_green_slime",
+      "enemy_bat",
+      "enemy_skeleton"
+    ],
+    "spawn_min": 4,
+    "spawn_max": 5,
+    "obstacle_count": 8,
+    "next_floor": 3
+  },
+  "3": {
+    "floor": 3,
+    "name": "深层矿洞",
+    "enemy_pool": [
+      "enemy_bat",
+      "enemy_skeleton"
+    ],
+    "spawn_min": 5,
+    "spawn_max": 7,
+    "obstacle_count": 10,
+    "next_floor": 4
+  },
+  "4": {
+    "floor": 4,
+    "name": "矿脉深处",
+    "enemy_pool": [
+      "enemy_skeleton"
+    ],
+    "spawn_min": 6,
+    "spawn_max": 8,
+    "obstacle_count": 12,
+    "next_floor": 5
+  },
+  "5": {
+    "floor": 5,
+    "name": "古老矿坑",
+    "enemy_pool": [
+      "enemy_green_slime",
+      "enemy_skeleton"
+    ],
+    "spawn_min": 7,
+    "spawn_max": 9,
+    "obstacle_count": 14,
+    "next_floor": 6
+  }
+}

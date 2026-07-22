@@ -1,0 +1,5 @@
+id,name,max_hp,damage,move_speed,detection_range,contact_damage,contact_cooldown,knockback_resist,loot_table_id,color,size
+#string,string,int,int,float,float,int,float,float,string,string,float
+enemy_green_slime,绿色史莱姆,24,0,35,120,8,1.0,0.3,loot_slime,#55cc55,14
+enemy_bat,蝙蝠,12,0,75,160,5,0.7,0.1,loot_bat,#9966cc,10
+enemy_skeleton,骷髅,36,0,45,140,12,1.2,0.6,loot_skeleton,#cccccc,14

@@ -38,5 +38,135 @@
     "sell_price": 0,
     "stack_max": 1,
     "buy_price": 0
+  },
+  "item_slime_essence": {
+    "id": "item_slime_essence",
+    "name": "史莱姆精华",
+    "description": "地牢掉落材料",
+    "type": "material",
+    "icon": "res://assets/art/items/slime_essence.png",
+    "sell_price": 15,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_bat_wing": {
+    "id": "item_bat_wing",
+    "name": "蝙蝠翅膀",
+    "description": "地牢掉落材料",
+    "type": "material",
+    "icon": "res://assets/art/items/bat_wing.png",
+    "sell_price": 25,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_bone": {
+    "id": "item_bone",
+    "name": "骨头",
+    "description": "地牢掉落材料",
+    "type": "material",
+    "icon": "res://assets/art/items/bone.png",
+    "sell_price": 20,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_copper_ore": {
+    "id": "item_copper_ore",
+    "name": "铜矿石",
+    "description": "地牢矿石",
+    "type": "ore",
+    "icon": "res://assets/art/items/copper_ore.png",
+    "sell_price": 40,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_iron_ore": {
+    "id": "item_iron_ore",
+    "name": "铁矿石",
+    "description": "深层矿石",
+    "type": "ore",
+    "icon": "res://assets/art/items/iron_ore.png",
+    "sell_price": 80,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_rod_bamboo": {
+    "id": "item_rod_bamboo",
+    "name": "竹钓竿",
+    "description": "基础钓竿",
+    "type": "tool",
+    "icon": "res://assets/art/items/rod_bamboo.png",
+    "sell_price": 0,
+    "stack_max": 1,
+    "buy_price": 100
+  },
+  "item_rod_fiberglass": {
+    "id": "item_rod_fiberglass",
+    "name": "玻璃纤维钓竿",
+    "description": "进阶钓竿",
+    "type": "tool",
+    "icon": "res://assets/art/items/rod_fiberglass.png",
+    "sell_price": 0,
+    "stack_max": 1,
+    "buy_price": 400
+  },
+  "item_fish_sardine": {
+    "id": "item_fish_sardine",
+    "name": "沙丁鱼",
+    "description": "常见海鱼",
+    "type": "fish",
+    "icon": "res://assets/art/items/fish_sardine.png",
+    "sell_price": 25,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_fish_bream": {
+    "id": "item_fish_bream",
+    "name": "鳊鱼",
+    "description": "淡水鱼",
+    "type": "fish",
+    "icon": "res://assets/art/items/fish_bream.png",
+    "sell_price": 35,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_fish_carp": {
+    "id": "item_fish_carp",
+    "name": "鲤鱼",
+    "description": "池塘常见",
+    "type": "fish",
+    "icon": "res://assets/art/items/fish_carp.png",
+    "sell_price": 45,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_fish_catfish": {
+    "id": "item_fish_catfish",
+    "name": "鲶鱼",
+    "description": "夜行鱼类",
+    "type": "fish",
+    "icon": "res://assets/art/items/fish_catfish.png",
+    "sell_price": 80,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_fish_trout": {
+    "id": "item_fish_trout",
+    "name": "鳟鱼",
+    "description": "溪流鱼王",
+    "type": "fish",
+    "icon": "res://assets/art/items/fish_trout.png",
+    "sell_price": 120,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_fish_goldfish": {
+    "id": "item_fish_goldfish",
+    "name": "金鱼",
+    "description": "稀有观赏鱼",
+    "type": "fish",
+    "icon": "res://assets/art/items/fish_goldfish.png",
+    "sell_price": 200,
+    "stack_max": 99,
+    "buy_price": 0
   }
 }

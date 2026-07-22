@@ -87,3 +87,101 @@ schedules:
     time_end: string
     map_id: string
     position: "int[]"
+
+enemies:
+  source: enemies.csv
+  output: enemies.json
+  key: id
+  fields:
+    id: string
+    name: string
+    max_hp: int
+    damage: int
+    move_speed: float
+    detection_range: float
+    contact_damage: int
+    contact_cooldown: float
+    knockback_resist: float
+    loot_table_id: string
+    color: string
+    size: float
+
+weapons:
+  source: weapons.csv
+  output: weapons.json
+  key: id
+  fields:
+    id: string
+    name: string
+    damage: int
+    range: float
+    arc_angle: float
+    cooldown: float
+    knockback: float
+    swing_duration: float
+
+dungeon_floors:
+  source: dungeon_floors.csv
+  output: dungeon_floors.json
+  key: floor
+  fields:
+    floor: int
+    name: string
+    enemy_pool: "string[]"
+    spawn_min: int
+    spawn_max: int
+    obstacle_count: int
+    next_floor: int
+
+loot_tables:
+  source: loot_tables.csv
+  output: loot_tables.json
+  key: id
+  fields:
+    id: string
+    item_id: string
+    weight: int
+    min_count: int
+    max_count: int
+
+fish:
+  source: fish.csv
+  output: fish.json
+  key: id
+  fields:
+    id: string
+    name: string
+    item_id: string
+    difficulty: int
+    behavior: string
+    progress_rate: float
+    escape_rate: float
+    min_fishing_level: int
+    seasons: "string[]"
+    time_slots: "string[]"
+    spawn_weight: int
+    color: string
+
+fishing_rods:
+  source: fishing_rods.csv
+  output: fishing_rods.json
+  key: id
+  fields:
+    id: string
+    name: string
+    item_id: string
+    bar_size: int
+    bar_gravity: float
+    bar_lift: float
+    cooldown_reduction: float
+
+fishing_spots:
+  source: fishing_spots.csv
+  output: fishing_spots.json
+  key: id
+  fields:
+    id: string
+    name: string
+    map_id: string
+    position: "int[]"
+    fish_pool: "string[]"

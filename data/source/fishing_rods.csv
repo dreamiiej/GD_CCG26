@@ -1,0 +1,4 @@
+id,name,item_id,bar_size,bar_gravity,bar_lift,cooldown_reduction
+#string,string,ref:items,int,float,float,float
+rod_bamboo,竹钓竿,item_rod_bamboo,36,120,200,0
+rod_fiberglass,玻璃纤维钓竿,item_rod_fiberglass,44,110,230,0.1

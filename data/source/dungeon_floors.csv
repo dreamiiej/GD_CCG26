@@ -1,0 +1,7 @@
+floor,name,enemy_pool,spawn_min,spawn_max,obstacle_count,next_floor
+#int,string,string[],int,int,int,int
+1,矿井入口,enemy_green_slime;enemy_bat,3,4,6,2
+2,浅层矿道,enemy_green_slime;enemy_bat;enemy_skeleton,4,5,8,3
+3,深层矿洞,enemy_bat;enemy_skeleton,5,7,10,4
+4,矿脉深处,enemy_skeleton,6,8,12,5
+5,古老矿坑,enemy_green_slime;enemy_skeleton,7,9,14,6

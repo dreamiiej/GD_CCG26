@@ -1,19 +1,20 @@
 extends Node
 
-@onready var day_label: Label = $Farm/HUD/DayLabel
-@onready var money_label: Label = $Farm/HUD/MoneyLabel
+@onready var dungeon: Node2D = $Dungeon
+@onready var fishing_pond: Node2D = $FishingPond
+@onready var farm: Node2D = $Farm
+
+var _scene_index := 2
 
 func _ready() -> void:
-	_update_hud()
-	EventBus.day_started.connect(_on_day_started)
-	EventBus.money_changed.connect(_on_money_changed)
+	_show_scene(_scene_index)
 
-func _on_day_started(day: int, season: String) -> void:
-	day_label.text = "第%d天 %s" % [day, season]
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("switch_scene"):
+		_scene_index = (_scene_index + 1) % 3
+		_show_scene(_scene_index)
 
-func _on_money_changed(amount: int) -> void:
-	money_label.text = "金钱: %d" % amount
-
-func _update_hud() -> void:
-	day_label.text = "第%d天 %s" % [GameState.current_day, GameState.get_season()]
-	money_label.text = "金钱: %d" % GameState.money
+func _show_scene(index: int) -> void:
+	dungeon.visible = index == 0
+	fishing_pond.visible = index == 1
+	farm.visible = index == 2
