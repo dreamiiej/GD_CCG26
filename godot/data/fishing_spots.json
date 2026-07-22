@@ -1,0 +1,19 @@
+{
+  "spot_farm_pond": {
+    "id": "spot_farm_pond",
+    "name": "农场池塘",
+    "map_id": "pond",
+    "position": [
+      200,
+      120
+    ],
+    "fish_pool": [
+      "fish_sardine",
+      "fish_bream",
+      "fish_carp",
+      "fish_catfish",
+      "fish_trout",
+      "fish_goldfish"
+    ]
+  }
+}

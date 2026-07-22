@@ -41,6 +41,22 @@ func get_npc(npc_id: String) -> Dictionary:
 func get_dialogue(dialogue_id: String) -> Dictionary:
 	return get_row("dialogues", dialogue_id)
 
+func get_enemy(enemy_id: String) -> Dictionary:
+	return get_row("enemies", enemy_id)
+
+func get_weapon(weapon_id: String) -> Dictionary:
+	return get_row("weapons", weapon_id)
+
+func get_dungeon_floor(floor_num: int) -> Dictionary:
+	return get_table("dungeon_floors").get(str(floor_num), {})
+
+func get_loot_entries(loot_table_id: String) -> Array:
+	var result: Array = []
+	for row in get_table("loot_tables").values():
+		if row.get("id", "").begins_with(loot_table_id + "|"):
+			result.append(row)
+	return result
+
 func get_shop_items(shop_id: String) -> Array:
 	var result: Array = []
 	for row in get_table("shops").values():
@@ -53,3 +69,64 @@ func get_npc_schedule(npc_id: String, season: String, weekday: int) -> Dictionar
 		if row.get("npc_id") == npc_id and row.get("season") == season and int(row.get("weekday", -1)) == weekday:
 			return row
 	return {}
+
+func roll_loot(loot_table_id: String) -> Array:
+	var entries := get_loot_entries(loot_table_id)
+	if entries.is_empty():
+		return []
+	var total_weight := 0
+	for entry in entries:
+		total_weight += int(entry.get("weight", 0))
+	if total_weight <= 0:
+		return []
+	var roll := randi_range(1, total_weight)
+	var cumulative := 0
+	for entry in entries:
+		cumulative += int(entry.get("weight", 0))
+		if roll <= cumulative:
+			var min_c := int(entry.get("min_count", 1))
+			var max_c := int(entry.get("max_count", 1))
+			var count := randi_range(min_c, max_c)
+			return [{"item_id": entry.get("item_id", ""), "count": count}]
+	return []
+
+func get_fish(fish_id: String) -> Dictionary:
+	return get_row("fish", fish_id)
+
+func get_fishing_rod(rod_id: String) -> Dictionary:
+	return get_row("fishing_rods", rod_id)
+
+func get_fishing_spot(spot_id: String) -> Dictionary:
+	return get_row("fishing_spots", spot_id)
+
+func roll_fish(pool: Array) -> String:
+	if pool.is_empty():
+		return ""
+	var season := GameState.get_season()
+	var time_slot := GameState.get_time_slot()
+	var candidates: Array = []
+	var total_weight := 0
+	for fish_id in pool:
+		var fish := get_fish(fish_id)
+		if fish.is_empty():
+			continue
+		if int(fish.get("min_fishing_level", 0)) > GameState.fishing_level:
+			continue
+		var seasons: Array = fish.get("seasons", [])
+		if not seasons.is_empty() and season not in seasons:
+			continue
+		var slots: Array = fish.get("time_slots", [])
+		if not slots.is_empty() and "全天" not in slots and time_slot not in slots:
+			continue
+		var weight := int(fish.get("spawn_weight", 1))
+		candidates.append({"id": fish_id, "weight": weight})
+		total_weight += weight
+	if candidates.is_empty():
+		return ""
+	var roll := randi_range(1, total_weight)
+	var cumulative := 0
+	for c in candidates:
+		cumulative += c["weight"]
+		if roll <= cumulative:
+			return c["id"]
+	return candidates[0]["id"]

@@ -1,0 +1,20 @@
+{
+  "rod_bamboo": {
+    "id": "rod_bamboo",
+    "name": "竹钓竿",
+    "item_id": "item_rod_bamboo",
+    "bar_size": 36,
+    "bar_gravity": 120.0,
+    "bar_lift": 200.0,
+    "cooldown_reduction": 0.0
+  },
+  "rod_fiberglass": {
+    "id": "rod_fiberglass",
+    "name": "玻璃纤维钓竿",
+    "item_id": "item_rod_fiberglass",
+    "bar_size": 44,
+    "bar_gravity": 110.0,
+    "bar_lift": 230.0,
+    "cooldown_reduction": 0.1
+  }
+}

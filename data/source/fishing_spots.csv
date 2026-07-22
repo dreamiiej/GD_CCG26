@@ -1,0 +1,3 @@
+id,name,map_id,position,fish_pool
+#string,string,string,int[],string[]
+spot_farm_pond,农场池塘,pond,200;120,fish_sardine;fish_bream;fish_carp;fish_catfish;fish_trout;fish_goldfish

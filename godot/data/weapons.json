@@ -1,0 +1,32 @@
+{
+  "weapon_rusty_sword": {
+    "id": "weapon_rusty_sword",
+    "name": "生锈的剑",
+    "damage": 10,
+    "range": 30.0,
+    "arc_angle": 100.0,
+    "cooldown": 0.45,
+    "knockback": 50.0,
+    "swing_duration": 0.12
+  },
+  "weapon_steel_sword": {
+    "id": "weapon_steel_sword",
+    "name": "钢剑",
+    "damage": 16,
+    "range": 34.0,
+    "arc_angle": 110.0,
+    "cooldown": 0.38,
+    "knockback": 65.0,
+    "swing_duration": 0.1
+  },
+  "weapon_obsidian_blade": {
+    "id": "weapon_obsidian_blade",
+    "name": "黑曜石之刃",
+    "damage": 22,
+    "range": 36.0,
+    "arc_angle": 120.0,
+    "cooldown": 0.32,
+    "knockback": 80.0,
+    "swing_duration": 0.08
+  }
+}

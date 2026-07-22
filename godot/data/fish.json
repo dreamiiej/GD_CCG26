@@ -1,0 +1,121 @@
+{
+  "fish_sardine": {
+    "id": "fish_sardine",
+    "name": "沙丁鱼",
+    "item_id": "item_fish_sardine",
+    "difficulty": 25,
+    "behavior": "mixed",
+    "progress_rate": 28.0,
+    "escape_rate": 18.0,
+    "min_fishing_level": 0,
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "time_slots": [
+      "全天"
+    ],
+    "spawn_weight": 35,
+    "color": "#6699cc"
+  },
+  "fish_bream": {
+    "id": "fish_bream",
+    "name": "鳊鱼",
+    "item_id": "item_fish_bream",
+    "difficulty": 35,
+    "behavior": "smooth",
+    "progress_rate": 24.0,
+    "escape_rate": 20.0,
+    "min_fishing_level": 0,
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "time_slots": [
+      "白天"
+    ],
+    "spawn_weight": 30,
+    "color": "#88aa66"
+  },
+  "fish_carp": {
+    "id": "fish_carp",
+    "name": "鲤鱼",
+    "item_id": "item_fish_carp",
+    "difficulty": 45,
+    "behavior": "sinker",
+    "progress_rate": 22.0,
+    "escape_rate": 22.0,
+    "min_fishing_level": 0,
+    "seasons": [
+      "春",
+      "夏",
+      "秋",
+      "冬"
+    ],
+    "time_slots": [
+      "全天"
+    ],
+    "spawn_weight": 25,
+    "color": "#aa7744"
+  },
+  "fish_catfish": {
+    "id": "fish_catfish",
+    "name": "鲶鱼",
+    "item_id": "item_fish_catfish",
+    "difficulty": 60,
+    "behavior": "dart",
+    "progress_rate": 20.0,
+    "escape_rate": 26.0,
+    "min_fishing_level": 1,
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "time_slots": [
+      "夜晚"
+    ],
+    "spawn_weight": 15,
+    "color": "#554433"
+  },
+  "fish_trout": {
+    "id": "fish_trout",
+    "name": "鳟鱼",
+    "item_id": "item_fish_trout",
+    "difficulty": 75,
+    "behavior": "floater",
+    "progress_rate": 18.0,
+    "escape_rate": 30.0,
+    "min_fishing_level": 2,
+    "seasons": [
+      "春",
+      "秋"
+    ],
+    "time_slots": [
+      "白天"
+    ],
+    "spawn_weight": 10,
+    "color": "#cc6644"
+  },
+  "fish_goldfish": {
+    "id": "fish_goldfish",
+    "name": "金鱼",
+    "item_id": "item_fish_goldfish",
+    "difficulty": 90,
+    "behavior": "mixed",
+    "progress_rate": 16.0,
+    "escape_rate": 35.0,
+    "min_fishing_level": 3,
+    "seasons": [
+      "春",
+      "夏"
+    ],
+    "time_slots": [
+      "白天"
+    ],
+    "spawn_weight": 5,
+    "color": "#ffcc00"
+  }
+}
