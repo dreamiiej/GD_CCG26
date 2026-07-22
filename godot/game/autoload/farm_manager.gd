@@ -97,6 +97,19 @@ func _try_harvest(grid_pos: Vector2i) -> bool:
 	_set_tile(grid_pos, {"state": TileState.TILLED, "crop_id": "", "grow_days": 0, "watered": false})
 	return true
 
+func water_all_tilled() -> void:
+	for key in _tiles.keys():
+		var tile: Dictionary = _tiles[key]
+		if tile.state == TileState.TILLED:
+			tile.state = TileState.WATERED
+			tile.watered = true
+			_tiles[key] = tile
+			tile_changed.emit(_parse_key(key))
+		elif tile.state == TileState.PLANTED:
+			tile.watered = true
+			_tiles[key] = tile
+			tile_changed.emit(_parse_key(key))
+
 func _on_day_started(_day: int, _season: String) -> void:
 	for key in _tiles.keys():
 		var tile: Dictionary = _tiles[key]

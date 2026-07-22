@@ -8,6 +8,7 @@
       "关于商店|dlg_mayor_shop",
       "聊聊天气|dlg_mayor_weather",
       "有任务吗|dlg_mayor_quest",
+      "赠送礼物|dlg_mayor_gift",
       "再见|"
     ],
     "actions": []
@@ -15,7 +16,31 @@
   "dlg_mayor_shop": {
     "id": "dlg_mayor_shop",
     "npc_id": "npc_mayor",
-    "text": "种子在杂货店有售，欢迎去看看。",
+    "text": "欢迎光临杂货店！",
+    "next_id": "",
+    "choices": [
+      "返回|dlg_mayor_welcome"
+    ],
+    "actions": [
+      "open_shop|shop_general"
+    ]
+  },
+  "dlg_mayor_gift": {
+    "id": "dlg_mayor_gift",
+    "npc_id": "npc_mayor",
+    "text": "谢谢你送的礼物，我很开心！",
+    "next_id": "",
+    "choices": [
+      "返回|dlg_mayor_welcome"
+    ],
+    "actions": [
+      "add_affection|npc_mayor|20"
+    ]
+  },
+  "dlg_mayor_friend": {
+    "id": "dlg_mayor_friend",
+    "npc_id": "npc_mayor",
+    "text": "我们是好朋友了！有什么需要尽管说。",
     "next_id": "",
     "choices": [
       "返回|dlg_mayor_welcome"

@@ -1,7 +1,9 @@
 id,npc_id,text,next_id,choices,actions
 #string,ref:npcs,string,string,string[],string[]
-dlg_mayor_welcome,npc_mayor,欢迎来到农场小镇！我是村长。,,关于商店|dlg_mayor_shop;聊聊天气|dlg_mayor_weather;有任务吗|dlg_mayor_quest;再见|,
-dlg_mayor_shop,npc_mayor,种子在杂货店有售，欢迎去看看。,,返回|dlg_mayor_welcome,
+dlg_mayor_welcome,npc_mayor,欢迎来到农场小镇！我是村长。,,关于商店|dlg_mayor_shop;聊聊天气|dlg_mayor_weather;有任务吗|dlg_mayor_quest;赠送礼物|dlg_mayor_gift;再见|,
+dlg_mayor_shop,npc_mayor,欢迎光临杂货店！,,返回|dlg_mayor_welcome,open_shop|shop_general
+dlg_mayor_gift,npc_mayor,谢谢你送的礼物，我很开心！,,返回|dlg_mayor_welcome,add_affection|npc_mayor|20
+dlg_mayor_friend,npc_mayor,我们是好朋友了！有什么需要尽管说。,,返回|dlg_mayor_welcome,
 dlg_mayor_weather,npc_mayor,今天天气不错，适合下地干活。,,返回|dlg_mayor_welcome,
 dlg_mayor_quest,npc_mayor,你能帮我收集10个防风草吗？,dlg_mayor_welcome,,accept_quest|quest_turnip_collect
 dlg_mayor_quest_active,npc_mayor,防风草收集得怎么样了？继续加油！,,返回|dlg_mayor_welcome,

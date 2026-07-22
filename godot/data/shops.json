@@ -4,5 +4,17 @@
     "item_id": "item_turnip_seed",
     "price": 20,
     "stock": -1
+  },
+  "shop_general|item_rod_bamboo": {
+    "shop_id": "shop_general",
+    "item_id": "item_rod_bamboo",
+    "price": 100,
+    "stock": -1
+  },
+  "shop_general|item_rod_fiberglass": {
+    "shop_id": "shop_general",
+    "item_id": "item_rod_fiberglass",
+    "price": 400,
+    "stock": 5
   }
 }

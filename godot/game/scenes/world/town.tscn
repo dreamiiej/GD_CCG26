@@ -1,0 +1,88 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://game/scenes/world/world_map.gd" id="1"]
+[ext_resource type="PackedScene" path="res://game/scenes/player/player.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://game/scenes/npc/npc.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://game/ui/dialogue/dialogue_box.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://game/ui/quest/quest_log.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://game/ui/inventory/inventory_ui.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://game/scenes/world/map_door.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://game/scenes/world/craft_station.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://game/ui/shop/shop_ui.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://game/ui/crafting/crafting_ui.tscn" id="10"]
+
+[node name="Town" type="Node2D"]
+script = ExtResource("1")
+map_id = "town"
+
+[node name="Ground" type="ColorRect" parent="."]
+offset_left = -320.0
+offset_top = -180.0
+offset_right = 320.0
+offset_bottom = 180.0
+color = Color(0.55, 0.45, 0.35, 1)
+
+[node name="Player" parent="." instance=ExtResource("2")]
+position = Vector2(-40, 0)
+
+[node name="Mayor" parent="." instance=ExtResource("3")]
+position = Vector2(160, 128)
+npc_id = "npc_mayor"
+
+[node name="CraftStation" parent="." instance=ExtResource("8")]
+position = Vector2(60, -20)
+
+[node name="ToFarm" parent="." instance=ExtResource("7")]
+position = Vector2(-120, 0)
+target_map = "farm"
+spawn_position = Vector2(100, 0)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="WeatherOverlay" type="ColorRect" parent="."]
+visible = false
+offset_left = -320.0
+offset_top = -180.0
+offset_right = 320.0
+offset_bottom = 180.0
+mouse_filter = 2
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="DayLabel" type="Label" parent="HUD"]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 240.0
+offset_bottom = 28.0
+text = "第1天 春"
+
+[node name="MoneyLabel" type="Label" parent="HUD"]
+offset_left = 8.0
+offset_top = 28.0
+offset_right = 200.0
+offset_bottom = 48.0
+text = "金钱: 500"
+
+[node name="WeatherLabel" type="Label" parent="HUD"]
+offset_left = 8.0
+offset_top = 48.0
+offset_right = 200.0
+offset_bottom = 68.0
+text = "天气: 晴天"
+
+[node name="HintLabel" type="Label" parent="HUD"]
+offset_left = 8.0
+offset_top = 68.0
+offset_right = 500.0
+offset_bottom = 88.0
+text = "E 交互 | F5 保存 F9 读档 | Tab 切换场景"
+
+[node name="DialogueBox" parent="HUD" instance=ExtResource("4")]
+
+[node name="QuestLog" parent="HUD" instance=ExtResource("5")]
+
+[node name="InventoryUI" parent="HUD" instance=ExtResource("6")]
+
+[node name="ShopUI" parent="HUD" instance=ExtResource("9")]
+
+[node name="CraftingUI" parent="HUD" instance=ExtResource("10")]

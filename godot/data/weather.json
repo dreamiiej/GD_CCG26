@@ -1,0 +1,44 @@
+{
+  "weather_sunny": {
+    "id": "weather_sunny",
+    "name": "晴天",
+    "seasons": [
+      "春",
+      "夏",
+      "秋",
+      "冬"
+    ],
+    "weight": 50,
+    "rain_waters_farm": false
+  },
+  "weather_rain": {
+    "id": "weather_rain",
+    "name": "雨天",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "weight": 30,
+    "rain_waters_farm": true
+  },
+  "weather_storm": {
+    "id": "weather_storm",
+    "name": "暴风雨",
+    "seasons": [
+      "夏",
+      "秋"
+    ],
+    "weight": 10,
+    "rain_waters_farm": true
+  },
+  "weather_snow": {
+    "id": "weather_snow",
+    "name": "下雪",
+    "seasons": [
+      "冬"
+    ],
+    "weight": 40,
+    "rain_waters_farm": false
+  }
+}

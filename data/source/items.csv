@@ -17,3 +17,5 @@ item_fish_carp,鲤鱼,池塘常见,fish,res://assets/art/items/fish_carp.png,45,
 item_fish_catfish,鲶鱼,夜行鱼类,fish,res://assets/art/items/fish_catfish.png,80,99,0
 item_fish_trout,鳟鱼,溪流鱼王,fish,res://assets/art/items/fish_trout.png,120,99,0
 item_fish_goldfish,金鱼,稀有观赏鱼,fish,res://assets/art/items/fish_goldfish.png,200,99,0
+item_turnip_juice,防风草汁,新鲜果汁,food,res://assets/art/items/turnip_juice.png,80,99,0
+item_fish_meal,鱼料理,营养餐食,food,res://assets/art/items/fish_meal.png,150,99,0

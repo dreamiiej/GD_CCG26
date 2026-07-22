@@ -24,6 +24,8 @@ var inventory: Dictionary = {
 }
 var fishing_level: int = 0
 var fishing_exp: int = 0
+var npc_affection: Dictionary = {}
+var skill_exp: Dictionary = {}
 
 func get_season() -> String:
 	return SEASONS[current_season_index]

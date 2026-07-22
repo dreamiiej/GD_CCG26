@@ -1,0 +1,4 @@
+id,output_item,output_count,inputs,station,skill_id,min_skill_level
+#string,ref:items,int,string[],string,ref:skills,int
+recipe_turnip_juice,item_turnip_juice,1,item_turnip|3,craft_table,skill_crafting,0
+recipe_fish_meal,item_fish_meal,1,item_fish_sardine|2;item_turnip|1,craft_table,skill_crafting,1

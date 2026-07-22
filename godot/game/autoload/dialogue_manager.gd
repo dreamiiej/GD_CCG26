@@ -62,13 +62,19 @@ func _show_current() -> void:
 	var next_id := str(node.get("next_id", ""))
 	var has_continue := choices.is_empty() and next_id != ""
 	for raw in node.get("actions", []):
-		QuestManager.execute_action(str(raw))
+		_execute_action(str(raw))
 	node_changed.emit(
 		str(npc.get("name", "")),
 		str(node.get("text", "")),
 		choices,
 		has_continue
 	)
+
+func _execute_action(action: String) -> void:
+	QuestManager.execute_action(action)
+	ShopManager.execute_action(action)
+	CraftingManager.execute_action(action)
+	NpcManager.execute_action(action)
 
 func _parse_choice(raw: String) -> Dictionary:
 	var parts := raw.split("|", false, 1)

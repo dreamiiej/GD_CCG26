@@ -29,6 +29,13 @@ QuestManager="*res://game/autoload/quest_manager.gd"
 FarmManager="*res://game/autoload/farm_manager.gd"
 DungeonManager="*res://game/autoload/dungeon_manager.gd"
 FishingManager="*res://game/autoload/fishing_manager.gd"
+ShopManager="*res://game/autoload/shop_manager.gd"
+ShippingManager="*res://game/autoload/shipping_manager.gd"
+WeatherManager="*res://game/autoload/weather_manager.gd"
+SkillManager="*res://game/autoload/skill_manager.gd"
+CraftingManager="*res://game/autoload/crafting_manager.gd"
+NpcManager="*res://game/autoload/npc_manager.gd"
+WorldManager="*res://game/autoload/world_manager.gd"
 
 [display]
 
@@ -145,6 +152,16 @@ hotbar_8={
 hotbar_9={
 "deadzone": 0.5,
 "events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":57,"key_label":0,"unicode":57,"location":0,"echo":false,"script":null)
+]
+}
+save_game={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194332,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+]
+}
+load_game={
+"deadzone": 0.5,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194330,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
 ]
 }
 
