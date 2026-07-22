@@ -9,3 +9,11 @@ item_bat_wing,蝙蝠翅膀,地牢掉落材料,material,res://assets/art/items/ba
 item_bone,骨头,地牢掉落材料,material,res://assets/art/items/bone.png,20,99,0
 item_copper_ore,铜矿石,地牢矿石,ore,res://assets/art/items/copper_ore.png,40,99,0
 item_iron_ore,铁矿石,深层矿石,ore,res://assets/art/items/iron_ore.png,80,99,0
+item_rod_bamboo,竹钓竿,基础钓竿,tool,res://assets/art/items/rod_bamboo.png,0,1,100
+item_rod_fiberglass,玻璃纤维钓竿,进阶钓竿,tool,res://assets/art/items/rod_fiberglass.png,0,1,400
+item_fish_sardine,沙丁鱼,常见海鱼,fish,res://assets/art/items/fish_sardine.png,25,99,0
+item_fish_bream,鳊鱼,淡水鱼,fish,res://assets/art/items/fish_bream.png,35,99,0
+item_fish_carp,鲤鱼,池塘常见,fish,res://assets/art/items/fish_carp.png,45,99,0
+item_fish_catfish,鲶鱼,夜行鱼类,fish,res://assets/art/items/fish_catfish.png,80,99,0
+item_fish_trout,鳟鱼,溪流鱼王,fish,res://assets/art/items/fish_trout.png,120,99,0
+item_fish_goldfish,金鱼,稀有观赏鱼,fish,res://assets/art/items/fish_goldfish.png,200,99,0

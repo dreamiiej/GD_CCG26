@@ -1,0 +1,8 @@
+id,name,item_id,difficulty,behavior,progress_rate,escape_rate,min_fishing_level,seasons,time_slots,spawn_weight,color
+#string,string,ref:items,int,string,float,float,int,string[],string[],int,string
+fish_sardine,沙丁鱼,item_fish_sardine,25,mixed,28,18,0,春;夏;秋,全天,35,#6699cc
+fish_bream,鳊鱼,item_fish_bream,35,smooth,24,20,0,春;夏;秋,白天,30,#88aa66
+fish_carp,鲤鱼,item_fish_carp,45,sinker,22,22,0,春;夏;秋;冬,全天,25,#aa7744
+fish_catfish,鲶鱼,item_fish_catfish,60,dart,20,26,1,春;夏;秋,夜晚,15,#554433
+fish_trout,鳟鱼,item_fish_trout,75,floater,18,30,2,春;秋,白天,10,#cc6644
+fish_goldfish,金鱼,item_fish_goldfish,90,mixed,16,35,3,春;夏,白天,5,#ffcc00

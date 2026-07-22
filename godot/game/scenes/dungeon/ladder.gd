@@ -17,6 +17,12 @@ func show_ladder() -> void:
 	_active = true
 	label.text = "▼ 按 E 下楼"
 
-func _on_body_entered(body: Node2D) -> void:
-	if body.name == "Player" and Input.is_action_just_pressed("interact"):
-		activated.emit()
+func _process(_delta: float) -> void:
+	if not _active:
+		return
+	if not Input.is_action_just_pressed("interact"):
+		return
+	for body in get_overlapping_bodies():
+		if body.name == "Player":
+			activated.emit()
+			return
