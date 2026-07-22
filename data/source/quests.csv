@@ -1,0 +1,3 @@
+id,name,description,giver_npc_id,turn_in_npc_id,objectives,rewards,accept_dialogue_id,complete_dialogue_id,active_dialogue_id,prerequisite_quests
+#string,string,string,ref:npcs,ref:npcs,string[],string[],ref:dialogues,ref:dialogues,ref:dialogues,string[]
+quest_turnip_collect,收集防风草,帮村长收集10个防风草,npc_mayor,npc_mayor,collect|item_turnip|10,money|200,dlg_mayor_quest,dlg_mayor_quest_done,dlg_mayor_quest_active,

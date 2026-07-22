@@ -2,13 +2,19 @@ extends Node
 
 @onready var dungeon: Node2D = $Dungeon
 @onready var fishing_pond: Node2D = $FishingPond
+@onready var farm: Node2D = $Farm
+
+var _scene_index := 2
 
 func _ready() -> void:
-	dungeon.visible = false
-	fishing_pond.visible = true
+	_show_scene(_scene_index)
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("switch_scene"):
-		var show_fishing := not fishing_pond.visible
-		fishing_pond.visible = show_fishing
-		dungeon.visible = not show_fishing
+		_scene_index = (_scene_index + 1) % 3
+		_show_scene(_scene_index)
+
+func _show_scene(index: int) -> void:
+	dungeon.visible = index == 0
+	fishing_pond.visible = index == 1
+	farm.visible = index == 2

@@ -44,6 +44,7 @@ npcs:
     sprite_sheet: string
     default_map: string
     default_position: "int[]"
+    default_dialogue_id: string
 
 dialogues:
   source: dialogues.csv
@@ -54,7 +55,25 @@ dialogues:
     npc_id: string
     text: string
     next_id: string
-    choices: string
+    choices: "string[]"
+    actions: "string[]"
+
+quests:
+  source: quests.csv
+  output: quests.json
+  key: id
+  fields:
+    id: string
+    name: string
+    description: string
+    giver_npc_id: string
+    turn_in_npc_id: string
+    objectives: "string[]"
+    rewards: "string[]"
+    accept_dialogue_id: string
+    complete_dialogue_id: string
+    active_dialogue_id: string
+    prerequisite_quests: "string[]"
 
 schedules:
   source: schedules.csv

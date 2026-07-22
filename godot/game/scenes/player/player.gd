@@ -5,6 +5,7 @@ extends CombatEntity
 var facing: Vector2 = Vector2.DOWN
 var _attack_cooldown: float = 0.0
 var _is_attacking: bool = false
+var _nearby: Array = []
 
 @onready var sprite: ColorRect = $Sprite2D
 @onready var attack_hitbox: Hitbox = $AttackPivot/AttackHitbox
@@ -12,7 +13,21 @@ var _is_attacking: bool = false
 @onready var hurtbox: Hurtbox = $Hurtbox
 @onready var attack_visual: Polygon2D = $AttackPivot/AttackVisual
 
+func register_nearby(node: Node) -> void:
+	if node not in _nearby:
+		_nearby.append(node)
+
+func unregister_nearby(node: Node) -> void:
+	_nearby.erase(node)
+
+func register_nearby_npc(npc: Node) -> void:
+	register_nearby(npc)
+
+func unregister_nearby_npc(npc: Node) -> void:
+	unregister_nearby(npc)
+
 func _ready() -> void:
+	add_to_group("player")
 	max_hp = GameState.player_max_hp
 	current_hp = GameState.player_hp
 	knockback_resist = 0.2
@@ -25,6 +40,10 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	super._physics_process(delta)
+	if DialogueManager.is_active:
+		velocity = Vector2.ZERO
+		move_and_slide()
+		return
 	if _attack_cooldown > 0.0:
 		_attack_cooldown -= delta
 	if _is_attacking:
@@ -42,6 +61,16 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	if Input.is_action_just_pressed("attack"):
 		_try_attack()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if not event.is_action_pressed("interact"):
+		return
+	if DialogueManager.is_active:
+		return
+	for node in _nearby:
+		if node.has_method("interact"):
+			node.interact()
+			return
 
 func _try_attack() -> void:
 	if _attack_cooldown > 0.0 or _is_attacking:

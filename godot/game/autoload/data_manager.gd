@@ -41,6 +41,9 @@ func get_npc(npc_id: String) -> Dictionary:
 func get_dialogue(dialogue_id: String) -> Dictionary:
 	return get_row("dialogues", dialogue_id)
 
+func get_quest(quest_id: String) -> Dictionary:
+	return get_row("quests", quest_id)
+
 func get_enemy(enemy_id: String) -> Dictionary:
 	return get_row("enemies", enemy_id)
 
@@ -69,6 +72,13 @@ func get_npc_schedule(npc_id: String, season: String, weekday: int) -> Dictionar
 		if row.get("npc_id") == npc_id and row.get("season") == season and int(row.get("weekday", -1)) == weekday:
 			return row
 	return {}
+
+func get_npc_dialogues(npc_id: String) -> Array:
+	var result: Array = []
+	for row in get_table("dialogues").values():
+		if row.get("npc_id") == npc_id:
+			result.append(row)
+	return result
 
 func roll_loot(loot_table_id: String) -> Array:
 	var entries := get_loot_entries(loot_table_id)
