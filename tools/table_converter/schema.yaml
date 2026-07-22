@@ -185,3 +185,36 @@ fishing_spots:
     map_id: string
     position: "int[]"
     fish_pool: "string[]"
+
+skills:
+  source: skills.csv
+  output: skills.json
+  key: id
+  fields:
+    id: string
+    name: string
+    exp_thresholds: "int[]"
+
+recipes:
+  source: recipes.csv
+  output: recipes.json
+  key: id
+  fields:
+    id: string
+    output_item: string
+    output_count: int
+    inputs: "string[]"
+    station: string
+    skill_id: string
+    min_skill_level: int
+
+weather:
+  source: weather.csv
+  output: weather.json
+  key: id
+  fields:
+    id: string
+    name: string
+    seasons: "string[]"
+    weight: int
+    rain_waters_farm: bool

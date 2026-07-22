@@ -1,3 +1,5 @@
 shop_id,item_id,price,stock
 #string,ref:items,int,int
 shop_general,item_turnip_seed,20,-1
+shop_general,item_rod_bamboo,100,-1
+shop_general,item_rod_fiberglass,400,5

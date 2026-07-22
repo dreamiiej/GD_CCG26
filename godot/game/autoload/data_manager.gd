@@ -73,6 +73,45 @@ func get_shop_items(shop_id: String) -> Array:
 			result.append(row)
 	return result
 
+func get_npc_schedule_at(npc_id: String, season: String, weekday: int, hour: int) -> Dictionary:
+	for row in get_table("schedules").values():
+		if row.get("npc_id") != npc_id or row.get("season") != season:
+			continue
+		if int(row.get("weekday", -1)) != weekday:
+			continue
+		if _hour_in_schedule(hour, str(row.get("time_start", "")), str(row.get("time_end", ""))):
+			return row
+	return {}
+
+func get_skill(skill_id: String) -> Dictionary:
+	return get_row("skills", skill_id)
+
+func get_recipe(recipe_id: String) -> Dictionary:
+	return get_row("recipes", recipe_id)
+
+func get_weather(weather_id: String) -> Dictionary:
+	return get_row("weather", weather_id)
+
+func get_recipes_by_station(station: String) -> Array:
+	var result: Array = []
+	for row in get_table("recipes").values():
+		if row.get("station", "") == station:
+			result.append(row)
+	return result
+
+func _hour_in_schedule(hour: int, start: String, end: String) -> bool:
+	var start_hour := _parse_hour(start)
+	var end_hour := _parse_hour(end)
+	if start_hour <= end_hour:
+		return hour >= start_hour and hour < end_hour
+	return hour >= start_hour or hour < end_hour
+
+func _parse_hour(time_str: String) -> int:
+	if time_str == "":
+		return 0
+	var parts := time_str.split(":")
+	return int(parts[0])
+
 func get_npc_schedule(npc_id: String, season: String, weekday: int) -> Dictionary:
 	for row in get_table("schedules").values():
 		if row.get("npc_id") == npc_id and row.get("season") == season and int(row.get("weekday", -1)) == weekday:

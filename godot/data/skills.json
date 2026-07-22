@@ -1,0 +1,35 @@
+{
+  "skill_farming": {
+    "id": "skill_farming",
+    "name": "种植",
+    "exp_thresholds": [
+      0,
+      30,
+      100,
+      250,
+      500
+    ]
+  },
+  "skill_fishing": {
+    "id": "skill_fishing",
+    "name": "钓鱼",
+    "exp_thresholds": [
+      0,
+      50,
+      150,
+      350,
+      700
+    ]
+  },
+  "skill_crafting": {
+    "id": "skill_crafting",
+    "name": "制作",
+    "exp_thresholds": [
+      0,
+      20,
+      80,
+      200,
+      400
+    ]
+  }
+}

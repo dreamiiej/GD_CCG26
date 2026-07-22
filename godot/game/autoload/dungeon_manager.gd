@@ -38,3 +38,9 @@ func on_player_died() -> void:
 	current_floor = 1
 	floor_cleared = false
 	enemies_alive = 0
+
+func get_save_data() -> Dictionary:
+	return {"current_floor": current_floor}
+
+func load_data(data: Dictionary) -> void:
+	current_floor = int(data.get("current_floor", 1))

@@ -1,0 +1,5 @@
+id,name,exp_thresholds
+#string,string,int[]
+skill_farming,种植,0;30;100;250;500
+skill_fishing,钓鱼,0;50;150;350;700
+skill_crafting,制作,0;20;80;200;400

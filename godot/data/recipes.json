@@ -1,0 +1,25 @@
+{
+  "recipe_turnip_juice": {
+    "id": "recipe_turnip_juice",
+    "output_item": "item_turnip_juice",
+    "output_count": 1,
+    "inputs": [
+      "item_turnip|3"
+    ],
+    "station": "craft_table",
+    "skill_id": "skill_crafting",
+    "min_skill_level": 0
+  },
+  "recipe_fish_meal": {
+    "id": "recipe_fish_meal",
+    "output_item": "item_fish_meal",
+    "output_count": 1,
+    "inputs": [
+      "item_fish_sardine|2",
+      "item_turnip|1"
+    ],
+    "station": "craft_table",
+    "skill_id": "skill_crafting",
+    "min_skill_level": 1
+  }
+}

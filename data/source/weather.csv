@@ -1,0 +1,6 @@
+id,name,seasons,weight,rain_waters_farm
+#string,string,string[],int,bool
+weather_sunny,晴天,春;夏;秋;冬,50,false
+weather_rain,雨天,春;夏;秋,30,true
+weather_storm,暴风雨,夏;秋,10,true
+weather_snow,下雪,冬,40,false

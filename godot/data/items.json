@@ -168,5 +168,25 @@
     "sell_price": 200,
     "stack_max": 99,
     "buy_price": 0
+  },
+  "item_turnip_juice": {
+    "id": "item_turnip_juice",
+    "name": "防风草汁",
+    "description": "新鲜果汁",
+    "type": "food",
+    "icon": "res://assets/art/items/turnip_juice.png",
+    "sell_price": 80,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_fish_meal": {
+    "id": "item_fish_meal",
+    "name": "鱼料理",
+    "description": "营养餐食",
+    "type": "food",
+    "icon": "res://assets/art/items/fish_meal.png",
+    "sell_price": 150,
+    "stack_max": 99,
+    "buy_price": 0
   }
 }

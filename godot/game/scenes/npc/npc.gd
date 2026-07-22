@@ -13,13 +13,17 @@ func _ready() -> void:
 		name_label.text = str(data.get("name", ""))
 	interact_area.body_entered.connect(_on_body_entered)
 	interact_area.body_exited.connect(_on_body_exited)
+	NpcManager.register_npc(npc_id, self)
+
+func _exit_tree() -> void:
+	NpcManager.unregister_npc(npc_id)
 
 func interact() -> void:
 	if not _player_in_range or DialogueManager.is_active:
 		return
 	var data := DataManager.get_npc(npc_id)
 	var default_id := str(data.get("default_dialogue_id", ""))
-	var entry_id := QuestManager.get_npc_entry_dialogue(npc_id, default_id)
+	var entry_id := NpcManager.get_entry_dialogue(npc_id, default_id)
 	DialogueManager.start_dialogue(npc_id, entry_id)
 
 func is_player_nearby() -> bool:
