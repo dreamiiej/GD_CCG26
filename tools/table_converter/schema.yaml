@@ -44,6 +44,7 @@ npcs:
     sprite_sheet: string
     default_map: string
     default_position: "int[]"
+    default_dialogue_id: string
 
 dialogues:
   source: dialogues.csv
@@ -54,7 +55,7 @@ dialogues:
     npc_id: string
     text: string
     next_id: string
-    choices: string
+    choices: "string[]"
 
 schedules:
   source: schedules.csv

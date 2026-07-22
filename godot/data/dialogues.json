@@ -2,15 +2,46 @@
   "dlg_mayor_welcome": {
     "id": "dlg_mayor_welcome",
     "npc_id": "npc_mayor",
-    "text": "欢迎来到农场小镇！",
+    "text": "欢迎来到农场小镇！我是村长。",
     "next_id": "",
-    "choices": "[]"
+    "choices": [
+      "关于商店|dlg_mayor_shop",
+      "聊聊天气|dlg_mayor_weather",
+      "再见|"
+    ]
   },
   "dlg_mayor_shop": {
     "id": "dlg_mayor_shop",
     "npc_id": "npc_mayor",
-    "text": "种子在杂货店有售。",
+    "text": "种子在杂货店有售，欢迎去看看。",
     "next_id": "",
-    "choices": "[]"
+    "choices": [
+      "返回|dlg_mayor_welcome"
+    ]
+  },
+  "dlg_mayor_weather": {
+    "id": "dlg_mayor_weather",
+    "npc_id": "npc_mayor",
+    "text": "今天天气不错，适合下地干活。",
+    "next_id": "",
+    "choices": [
+      "返回|dlg_mayor_welcome"
+    ]
+  },
+  "dlg_mayor_quest": {
+    "id": "dlg_mayor_quest",
+    "npc_id": "npc_mayor",
+    "text": "你能帮我收集10个防风草吗？",
+    "next_id": "dlg_mayor_welcome",
+    "choices": []
+  },
+  "dlg_mayor_quest_done": {
+    "id": "dlg_mayor_quest_done",
+    "npc_id": "npc_mayor",
+    "text": "太感谢了！这是给你的奖励。",
+    "next_id": "",
+    "choices": [
+      "返回|dlg_mayor_welcome"
+    ]
   }
 }

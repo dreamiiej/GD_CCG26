@@ -5,8 +5,9 @@
     "sprite_sheet": "res://assets/art/characters/mayor_sheet.png",
     "default_map": "town",
     "default_position": [
-      "8",
-      "12"
-    ]
+      8,
+      12
+    ],
+    "default_dialogue_id": "dlg_mayor_welcome"
   }
 }

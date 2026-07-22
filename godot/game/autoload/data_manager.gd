@@ -53,3 +53,10 @@ func get_npc_schedule(npc_id: String, season: String, weekday: int) -> Dictionar
 		if row.get("npc_id") == npc_id and row.get("season") == season and int(row.get("weekday", -1)) == weekday:
 			return row
 	return {}
+
+func get_npc_dialogues(npc_id: String) -> Array:
+	var result: Array = []
+	for row in get_table("dialogues").values():
+		if row.get("npc_id") == npc_id:
+			result.append(row)
+	return result

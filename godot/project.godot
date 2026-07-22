@@ -23,6 +23,7 @@ EventBus="*res://game/autoload/event_bus.gd"
 DataManager="*res://game/autoload/data_manager.gd"
 SaveManager="*res://game/autoload/save_manager.gd"
 TimeManager="*res://game/autoload/time_manager.gd"
+DialogueManager="*res://game/autoload/dialogue_manager.gd"
 
 [display]
 
