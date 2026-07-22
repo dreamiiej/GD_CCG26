@@ -35,10 +35,8 @@ func _physics_process(_delta: float) -> void:
 func _find_nearby_spot() -> void:
 	near_spot = null
 	for spot in get_tree().get_nodes_in_group("fishing_spots"):
-		if spot is FishingSpot and spot.can_fish():
-			var dist := global_position.distance_to(spot.global_position)
-			if dist < 100.0:
-				near_spot = spot
+		if spot is FishingSpot and spot.player_inside:
+			near_spot = spot
 
 func _try_cast() -> void:
 	if not Input.is_action_just_pressed("fish_cast"):
