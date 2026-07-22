@@ -1,0 +1,5 @@
+id,name,damage,range,arc_angle,cooldown,knockback,swing_duration
+#string,string,int,float,float,float,float,float
+weapon_rusty_sword,生锈的剑,10,30,100,0.45,50,0.12
+weapon_steel_sword,钢剑,16,34,110,0.38,65,0.10
+weapon_obsidian_blade,黑曜石之刃,22,36,120,0.32,80,0.08

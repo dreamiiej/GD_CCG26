@@ -1,0 +1,51 @@
+{
+  "loot_slime|item_slime_essence": {
+    "id": "loot_slime|item_slime_essence",
+    "item_id": "item_slime_essence",
+    "weight": 70,
+    "min_count": 1,
+    "max_count": 2
+  },
+  "loot_slime|item_copper_ore": {
+    "id": "loot_slime|item_copper_ore",
+    "item_id": "item_copper_ore",
+    "weight": 30,
+    "min_count": 1,
+    "max_count": 1
+  },
+  "loot_bat|item_bat_wing": {
+    "id": "loot_bat|item_bat_wing",
+    "item_id": "item_bat_wing",
+    "weight": 60,
+    "min_count": 1,
+    "max_count": 1
+  },
+  "loot_bat|item_copper_ore": {
+    "id": "loot_bat|item_copper_ore",
+    "item_id": "item_copper_ore",
+    "weight": 40,
+    "min_count": 1,
+    "max_count": 2
+  },
+  "loot_skeleton|item_bone": {
+    "id": "loot_skeleton|item_bone",
+    "item_id": "item_bone",
+    "weight": 50,
+    "min_count": 1,
+    "max_count": 2
+  },
+  "loot_skeleton|item_iron_ore": {
+    "id": "loot_skeleton|item_iron_ore",
+    "item_id": "item_iron_ore",
+    "weight": 35,
+    "min_count": 1,
+    "max_count": 1
+  },
+  "loot_skeleton|item_copper_ore": {
+    "id": "loot_skeleton|item_copper_ore",
+    "item_id": "item_copper_ore",
+    "weight": 15,
+    "min_count": 1,
+    "max_count": 3
+  }
+}

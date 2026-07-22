@@ -38,5 +38,55 @@
     "sell_price": 0,
     "stack_max": 1,
     "buy_price": 0
+  },
+  "item_slime_essence": {
+    "id": "item_slime_essence",
+    "name": "史莱姆精华",
+    "description": "地牢掉落材料",
+    "type": "material",
+    "icon": "res://assets/art/items/slime_essence.png",
+    "sell_price": 15,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_bat_wing": {
+    "id": "item_bat_wing",
+    "name": "蝙蝠翅膀",
+    "description": "地牢掉落材料",
+    "type": "material",
+    "icon": "res://assets/art/items/bat_wing.png",
+    "sell_price": 25,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_bone": {
+    "id": "item_bone",
+    "name": "骨头",
+    "description": "地牢掉落材料",
+    "type": "material",
+    "icon": "res://assets/art/items/bone.png",
+    "sell_price": 20,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_copper_ore": {
+    "id": "item_copper_ore",
+    "name": "铜矿石",
+    "description": "地牢矿石",
+    "type": "ore",
+    "icon": "res://assets/art/items/copper_ore.png",
+    "sell_price": 40,
+    "stack_max": 99,
+    "buy_price": 0
+  },
+  "item_iron_ore": {
+    "id": "item_iron_ore",
+    "name": "铁矿石",
+    "description": "深层矿石",
+    "type": "ore",
+    "icon": "res://assets/art/items/iron_ore.png",
+    "sell_price": 80,
+    "stack_max": 99,
+    "buy_price": 0
   }
 }

@@ -4,3 +4,8 @@ item_turnip_seed,防风草种子,种植后6天收获,crop_seed,res://assets/art/
 item_turnip,防风草,新鲜蔬菜,crop,res://assets/art/items/turnip.png,35,99,0
 item_hoe,锄头,用于耕地,tool,res://assets/art/items/hoe.png,0,1,0
 item_watering_can,浇水壶,用于浇水,tool,res://assets/art/items/watering_can.png,0,1,0
+item_slime_essence,史莱姆精华,地牢掉落材料,material,res://assets/art/items/slime_essence.png,15,99,0
+item_bat_wing,蝙蝠翅膀,地牢掉落材料,material,res://assets/art/items/bat_wing.png,25,99,0
+item_bone,骨头,地牢掉落材料,material,res://assets/art/items/bone.png,20,99,0
+item_copper_ore,铜矿石,地牢矿石,ore,res://assets/art/items/copper_ore.png,40,99,0
+item_iron_ore,铁矿石,深层矿石,ore,res://assets/art/items/iron_ore.png,80,99,0

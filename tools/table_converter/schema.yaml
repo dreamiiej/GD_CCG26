@@ -68,3 +68,59 @@ schedules:
     time_end: string
     map_id: string
     position: "int[]"
+
+enemies:
+  source: enemies.csv
+  output: enemies.json
+  key: id
+  fields:
+    id: string
+    name: string
+    max_hp: int
+    damage: int
+    move_speed: float
+    detection_range: float
+    contact_damage: int
+    contact_cooldown: float
+    knockback_resist: float
+    loot_table_id: string
+    color: string
+    size: float
+
+weapons:
+  source: weapons.csv
+  output: weapons.json
+  key: id
+  fields:
+    id: string
+    name: string
+    damage: int
+    range: float
+    arc_angle: float
+    cooldown: float
+    knockback: float
+    swing_duration: float
+
+dungeon_floors:
+  source: dungeon_floors.csv
+  output: dungeon_floors.json
+  key: floor
+  fields:
+    floor: int
+    name: string
+    enemy_pool: "string[]"
+    spawn_min: int
+    spawn_max: int
+    obstacle_count: int
+    next_floor: int
+
+loot_tables:
+  source: loot_tables.csv
+  output: loot_tables.json
+  key: id
+  fields:
+    id: string
+    item_id: string
+    weight: int
+    min_count: int
+    max_count: int
