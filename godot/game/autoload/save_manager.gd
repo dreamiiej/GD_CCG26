@@ -15,6 +15,8 @@ func save_game(slot: int = 0) -> bool:
 		"player": {
 			"money": GameState.money,
 			"flags": GameState.flags,
+			"inventory": InventoryManager.get_save_data(),
+			"quests": QuestManager.get_save_data(),
 		},
 	}
 	var path := "%sslot_%d.json" % [SAVE_DIR, slot]
@@ -40,4 +42,8 @@ func load_game(slot: int = 0) -> bool:
 	var player_data: Dictionary = data.get("player", {})
 	GameState.money = int(player_data.get("money", 500))
 	GameState.flags = player_data.get("flags", {})
+	InventoryManager.load_data(player_data.get("inventory", {}))
+	var quest_data: Dictionary = player_data.get("quests", {})
+	QuestManager.load_data(quest_data.get("active", {}), quest_data.get("completed", []))
+	EventBus.money_changed.emit(GameState.money)
 	return true

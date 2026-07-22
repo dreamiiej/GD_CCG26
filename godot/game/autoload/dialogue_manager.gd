@@ -61,6 +61,8 @@ func _show_current() -> void:
 		choices.append(_parse_choice(str(raw)))
 	var next_id := str(node.get("next_id", ""))
 	var has_continue := choices.is_empty() and next_id != ""
+	for raw in node.get("actions", []):
+		QuestManager.execute_action(str(raw))
 	node_changed.emit(
 		str(npc.get("name", "")),
 		str(node.get("text", "")),

@@ -7,8 +7,10 @@
     "choices": [
       "关于商店|dlg_mayor_shop",
       "聊聊天气|dlg_mayor_weather",
+      "有任务吗|dlg_mayor_quest",
       "再见|"
-    ]
+    ],
+    "actions": []
   },
   "dlg_mayor_shop": {
     "id": "dlg_mayor_shop",
@@ -17,7 +19,8 @@
     "next_id": "",
     "choices": [
       "返回|dlg_mayor_welcome"
-    ]
+    ],
+    "actions": []
   },
   "dlg_mayor_weather": {
     "id": "dlg_mayor_weather",
@@ -26,14 +29,28 @@
     "next_id": "",
     "choices": [
       "返回|dlg_mayor_welcome"
-    ]
+    ],
+    "actions": []
   },
   "dlg_mayor_quest": {
     "id": "dlg_mayor_quest",
     "npc_id": "npc_mayor",
     "text": "你能帮我收集10个防风草吗？",
     "next_id": "dlg_mayor_welcome",
-    "choices": []
+    "choices": [],
+    "actions": [
+      "accept_quest|quest_turnip_collect"
+    ]
+  },
+  "dlg_mayor_quest_active": {
+    "id": "dlg_mayor_quest_active",
+    "npc_id": "npc_mayor",
+    "text": "防风草收集得怎么样了？继续加油！",
+    "next_id": "",
+    "choices": [
+      "返回|dlg_mayor_welcome"
+    ],
+    "actions": []
   },
   "dlg_mayor_quest_done": {
     "id": "dlg_mayor_quest_done",
@@ -42,6 +59,9 @@
     "next_id": "",
     "choices": [
       "返回|dlg_mayor_welcome"
+    ],
+    "actions": [
+      "complete_quest|quest_turnip_collect"
     ]
   }
 }

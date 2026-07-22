@@ -24,6 +24,8 @@ DataManager="*res://game/autoload/data_manager.gd"
 SaveManager="*res://game/autoload/save_manager.gd"
 TimeManager="*res://game/autoload/time_manager.gd"
 DialogueManager="*res://game/autoload/dialogue_manager.gd"
+InventoryManager="*res://game/autoload/inventory_manager.gd"
+QuestManager="*res://game/autoload/quest_manager.gd"
 
 [display]
 

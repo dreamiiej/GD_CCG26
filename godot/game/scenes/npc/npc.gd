@@ -17,7 +17,10 @@ func _ready() -> void:
 func interact() -> void:
 	if not _player_in_range or DialogueManager.is_active:
 		return
-	DialogueManager.start_dialogue(npc_id)
+	var data := DataManager.get_npc(npc_id)
+	var default_id := str(data.get("default_dialogue_id", ""))
+	var entry_id := QuestManager.get_npc_entry_dialogue(npc_id, default_id)
+	DialogueManager.start_dialogue(npc_id, entry_id)
 
 func is_player_nearby() -> bool:
 	return _player_in_range

@@ -2,7 +2,20 @@ extends CharacterBody2D
 
 @export var speed: float = 80.0
 
-var _nearby_npc: Node = null
+var _nearby: Array = []
+
+func register_nearby(node: Node) -> void:
+	if node not in _nearby:
+		_nearby.append(node)
+
+func unregister_nearby(node: Node) -> void:
+	_nearby.erase(node)
+
+func register_nearby_npc(npc: Node) -> void:
+	register_nearby(npc)
+
+func unregister_nearby_npc(npc: Node) -> void:
+	unregister_nearby(npc)
 
 func _ready() -> void:
 	add_to_group("player")
@@ -26,12 +39,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		return
 	if DialogueManager.is_active:
 		return
-	if _nearby_npc and _nearby_npc.has_method("interact"):
-		_nearby_npc.interact()
-
-func register_nearby_npc(npc: Node) -> void:
-	_nearby_npc = npc
-
-func unregister_nearby_npc(npc: Node) -> void:
-	if _nearby_npc == npc:
-		_nearby_npc = null
+	for node in _nearby:
+		if node.has_method("interact"):
+			node.interact()
+			return

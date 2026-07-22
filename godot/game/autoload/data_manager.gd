@@ -41,6 +41,9 @@ func get_npc(npc_id: String) -> Dictionary:
 func get_dialogue(dialogue_id: String) -> Dictionary:
 	return get_row("dialogues", dialogue_id)
 
+func get_quest(quest_id: String) -> Dictionary:
+	return get_row("quests", quest_id)
+
 func get_shop_items(shop_id: String) -> Array:
 	var result: Array = []
 	for row in get_table("shops").values():
