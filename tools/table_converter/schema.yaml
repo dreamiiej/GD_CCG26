@@ -1,0 +1,70 @@
+items:
+  source: items.csv
+  output: items.json
+  key: id
+  fields:
+    id: string
+    name: string
+    description: string
+    type: string
+    icon: string
+    sell_price: int
+    stack_max: int
+    buy_price: int
+
+crops:
+  source: crops.csv
+  output: crops.json
+  key: id
+  fields:
+    id: string
+    seed_item_id: string
+    harvest_item_id: string
+    grow_days: int
+    seasons: "string[]"
+    sprite_stages: string
+
+shops:
+  source: shops.csv
+  output: shops.json
+  key: [shop_id, item_id]
+  fields:
+    shop_id: string
+    item_id: string
+    price: int
+    stock: int
+
+npcs:
+  source: npcs.csv
+  output: npcs.json
+  key: id
+  fields:
+    id: string
+    name: string
+    sprite_sheet: string
+    default_map: string
+    default_position: "int[]"
+
+dialogues:
+  source: dialogues.csv
+  output: dialogues.json
+  key: id
+  fields:
+    id: string
+    npc_id: string
+    text: string
+    next_id: string
+    choices: string
+
+schedules:
+  source: schedules.csv
+  output: schedules.json
+  key: [npc_id, season, weekday, time_start]
+  fields:
+    npc_id: string
+    season: string
+    weekday: int
+    time_start: string
+    time_end: string
+    map_id: string
+    position: "int[]"

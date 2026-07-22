@@ -1,0 +1,3 @@
+id,seed_item_id,harvest_item_id,grow_days,seasons,sprite_stages
+#string,ref:items,ref:items,int,string[],string[]
+crop_turnip,item_turnip_seed,item_turnip,6,春;夏;秋,res://assets/art/crops/turnip

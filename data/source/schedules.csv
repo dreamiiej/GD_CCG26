@@ -1,0 +1,4 @@
+npc_id,season,weekday,time_start,time_end,map_id,position
+#string,string,int,string,string,string,int[]
+npc_mayor,春,1,08:00,12:00,town,10;8
+npc_mayor,春,1,14:00,18:00,town,15;12
